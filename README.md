@@ -1,48 +1,59 @@
 
 <div align="center">
 
-<img src="assets/universal-video-production-super-skill-poster.png" alt="Universal Video Production Super-Skill by Rustam Saikia" width="100%">
+<!-- MAIN PROJECT POSTER -->
+<img src="./assets/universal-video-production-super-skill-poster.png"
+     width="90%"
+     alt="Universal Video Production Super-Skill"/>
 
-<br>
+<br/><br/>
 
-<a href="SKILL.md"><img src="https://img.shields.io/badge/MASTER_SKILL-E11D48?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
-<a href="INSTALL.md"><img src="https://img.shields.io/badge/INSTALLATION-111827?style=for-the-badge&logo=github"></a>
-<a href="SOURCE_INTEGRATION.md"><img src="https://img.shields.io/badge/SOURCE_INTEGRATION-2563EB?style=for-the-badge"></a>
-
-# UNIVERSAL VIDEO PRODUCTION
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=26&duration=2500&pause=700&color=FF3030&center=true&vCenter=true&width=850&lines=UNIVERSAL+VIDEO+PRODUCTION;IMAGINE.+CREATE.+PRODUCE.;ONE+SKILL.+UNLIMITED+POSSIBILITIES.;BUILT+BY+RUSTAM+SAIKIA." alt="Animated title"/>
 
 ### THE ALL-IN-ONE CREATIVE PRODUCTION ENGINE
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=2800&pause=700&color=F43F5E&center=true&vCenter=true&width=720&lines=Imagine.+Create.+Produce.+Without+Limits.;One+brief.+Any+video+format.;A+complete+creative+production+workflow." alt="Animated tagline">
+**A universal AI-assisted video production skill for transforming ideas into complete creative productions.**
 
-**One brief. Any video format. A coordinated production workflow.**
+<br/>
 
-![Version](https://img.shields.io/badge/VERSION-1.1.0-E11D48?style=for-the-badge&labelColor=111827)
-![Android First](https://img.shields.io/badge/ANDROID-FIRST-22C55E?style=for-the-badge&labelColor=111827)
-![Cross Platform](https://img.shields.io/badge/CROSS--AGENT-38BDF8?style=for-the-badge&labelColor=111827)
-![Rights Aware](https://img.shields.io/badge/RIGHTS-AWARE-F59E0B?style=for-the-badge&labelColor=111827)
+<a href="SKILL.md"><img src="https://img.shields.io/badge/MASTER_SKILL-E11D48?style=for-the-badge&logo=readthedocs&logoColor=white"/></a>
+<a href="INSTALL.md"><img src="https://img.shields.io/badge/INSTALLATION-171717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="SOURCE_INTEGRATION.md"><img src="https://img.shields.io/badge/DOCUMENTATION-2563EB?style=for-the-badge"/></a>
 
-**Created and maintained by Rustam Saikia**
+<br/><br/>
 
-[Explore the Skill](SKILL.md) · [Installation](INSTALL.md) · [Source Integration](SOURCE_INTEGRATION.md) · [Changelog](CHANGELOG.md)
+<img src="https://img.shields.io/badge/PLATFORM-UNIVERSAL-38BDF8?style=flat-square"/>
+<img src="https://img.shields.io/badge/WORKFLOW-AGENTIC-9333EA?style=flat-square"/>
+<img src="https://img.shields.io/badge/APPROACH-MOBILE_FIRST-22C55E?style=flat-square"/>
+<img src="https://img.shields.io/badge/VERSION-1.1.0-E11D48?style=flat-square"/>
+
+<br/><br/>
+
+**CREATED & DESIGNED BY**
+
+# ✦ RUSTAM SAIKIA ✦
+
+*AI Workflow Developer · Independent Creator*
 
 </div>
 
 ---
 
-## ✦ 01 — THE VISION
+# ◈ ABOUT THE PROJECT
 
-Universal Video Production is a modular, mobile-first creative production system for planning, coordinating, creating, editing, reviewing, and packaging many kinds of videos.
+Universal Video Production is a modular AI video-production skill designed to coordinate the complete creative workflow.
 
-It routes each brief to the right specialist workflow instead of forcing every idea into one template.
+From the first idea to the final video, it organizes research, scriptwriting, storyboarding, visual development, animation, editing, sound design, quality assurance, and delivery.
 
-Whether you want to create a documentary, cinematic sequence, 2D animation, 3D scene, Roblox-inspired short, motion-graphics explainer, or technical walkthrough, this system builds a production plan around your actual requirements.
+Instead of forcing every project into one production style, it adapts to different creative disciplines and available tools.
 
-> **Creative range meets production discipline:** original storytelling, specialist workflows, phone-aware execution, quality checks, and asset-rights tracking.
+**The vision:**
+
+> One skill. Multiple creative disciplines. One unified production system.
 
 ---
 
-## ◈ 02 — THE PRODUCTION UNIVERSE
+# 🎬 PRODUCTION CAPABILITIES
 
 <table>
 <tr>
@@ -51,29 +62,28 @@ Whether you want to create a documentary, cinematic sequence, 2D animation, 3D s
 ### 🎨 2D ANIMATION
 
 - Frame-by-frame animation
-- Hand-drawn animation
-- Vector and cutout animation
-- Rigged characters
+- Character animation
 - Motion comics
+- Vector animation
 - Stick-figure storytelling
+- Visual narratives
 
 ### 🧊 3D & CGI
 
 - 3D modeling
 - Materials and lighting
 - Character rigging
-- Character animation
-- Realistic and stylized scenes
-- Simulation and compositing
+- Scene development
+- Cinematic rendering
+- Compositing
 
-### 🕹️ GAME & ROBLOX
+### 🎮 GAME & ROBLOX
 
-- Original blocky characters
-- Game-world environments
-- Gameplay capture
+- Game-inspired storytelling
+- Original characters
+- Gameplay cinematics
 - Machinima
-- Cinematic trailers
-- Voxel and retro visuals
+- Game-world environments
 
 </td>
 <td width="50%" valign="top">
@@ -82,335 +92,330 @@ Whether you want to create a documentary, cinematic sequence, 2D animation, 3D s
 
 - Kinetic typography
 - Animated infographics
-- Data visualization
+- Visual effects
 - UI animations
-- Product explainers
-- Animated diagrams
+- Data visualization
 
-### 🎥 DOCUMENTARY & EXPLAINERS
+### 🎥 DOCUMENTARY
 
-- Evidence-led storytelling
-- Historical documentaries
+- Historical storytelling
+- Research-driven videos
+- Educational explainers
 - Science and technology
 - Archival-media workflows
-- Visual reconstructions
-- Educational videos
 
-### 💻 TECHNICAL DOCUMENTATION
+### 💻 TECHNICAL VIDEOS
 
-- App walkthroughs
-- Website demonstrations
-- API explainers
-- Codebase documentation
-- Screen-recorded tutorials
-- Step-by-step guides
+- Software demonstrations
+- Website walkthroughs
+- API explanations
+- Coding tutorials
+- Technical documentation
 
 </td>
 </tr>
 </table>
 
-Also supports cinematic films, trailers, social videos, Shorts, Reels, talking-head edits, and hybrid productions.
-
----
-
-## ⟡ 03 — THE PRODUCTION PIPELINE
-
 <div align="center">
 
-<img src="assets/production-flow.svg" alt="Eight-stage video production workflow" width="100%">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2200&pause=500&color=38BDF8&center=true&vCenter=true&width=650&lines=2D+Animation;3D+Production;Cinematic+Storytelling;Motion+Graphics;Documentary+Production;Technical+Video+Creation" alt="Production styles"/>
 
 </div>
 
-| Stage | Production Process | Deliverable |
+---
+
+# 🧠 SYSTEM ARCHITECTURE
+
+The system follows a coordinated specialist-agent architecture.
+
+```mermaid
+flowchart TD
+    A(["CREATIVE IDEA"]) --> B["MASTER DIRECTOR"]
+    B --> C["RESEARCH & FACT CHECK"]
+    C --> D["SCRIPT & NARRATION"]
+    D --> E["STORYBOARD & SHOT DESIGN"]
+    E --> F{"PRODUCTION TYPE"}
+
+    F --> G["2D / 3D ANIMATION"]
+    F --> H["DOCUMENTARY"]
+    F --> I["GAME / ROBLOX"]
+    F --> J["MOTION GRAPHICS"]
+    F --> K["TECHNICAL VIDEO"]
+
+    G --> L["EDITING & SOUND"]
+    H --> L
+    I --> L
+    J --> L
+    K --> L
+
+    L --> M["QUALITY ASSURANCE"]
+    M --> N["RIGHTS & LICENSING"]
+    N --> O(["FINAL DELIVERY"])
+
+    style A fill:#991b1b,color:#fff
+    style B fill:#7f1d1d,color:#fff
+    style F fill:#1e3a8a,color:#fff
+    style M fill:#14532d,color:#fff
+    style O fill:#166534,color:#fff
+```
+
+## SPECIALIST AGENTS
+
+| Agent | Responsibility |
+|---|---|
+| Master Director | Production coordination |
+| Research Agent | Research and verification |
+| Script Agent | Original scripts and narration |
+| Storyboard Agent | Shot design and continuity |
+| Animation Agent | 2D and 3D workflows |
+| Game Agent | Game and Roblox workflows |
+| Motion Agent | Graphics and explainers |
+| Editing Agent | Editing, audio and captions |
+| Rights Agent | Licensing and credits |
+| QA Agent | Quality verification |
+
+---
+
+# ⚡ THE COMPLETE PRODUCTION PIPELINE
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/01_DISCOVER-991B1B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02_RESEARCH-7F1D1D?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03_SCRIPT-9F1239?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/04_DESIGN-1D4ED8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/05_CREATE-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/06_EDIT-0369A1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/07_REVIEW-15803D?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/08_DELIVER-16A34A?style=for-the-badge"/>
+
+</div>
+
+| Stage | Process | Deliverable |
 |---|---|---|
-| 01 | **Discover** — Understand the brief | Production brief |
-| 02 | **Research** — Verify facts and references | Research notes |
-| 03 | **Write** — Develop scripts and narration | Approved script |
-| 04 | **Design** — Storyboard and visual direction | Visual plan |
-| 05 | **Create** — Generate or source production assets | Assets |
-| 06 | **Assemble** — Edit, animate, and mix | Video draft |
-| 07 | **Review** — Check quality, continuity, and rights | QA report |
-| 08 | **Deliver** — Package final materials | Final deliverables |
+| 01 | Discover | Creative brief |
+| 02 | Research | Research document |
+| 03 | Script | Original script |
+| 04 | Design | Storyboard |
+| 05 | Create | Production assets |
+| 06 | Edit | Video draft |
+| 07 | Review | QA report |
+| 08 | Deliver | Final project |
 
 ---
 
-## 🤖 04 — SPECIALIST AGENT ARCHITECTURE
+# 📱 ANDROID-FIRST PRODUCTION
 
-The Master Director coordinates specialist roles and keeps the entire production consistent.
+Designed to support mobile-oriented creative workflows.
 
-| Specialist | Responsibility |
+| Environment | Description |
 |---|---|
-| Master Director / Producer | Routing, milestones, approvals |
-| Research & Fact-checking | Sources and verification |
-| Script & Narration | Scripts, voice text, timing |
-| Storyboard & Shot Design | Shots, camera, continuity |
-| 2D / 3D Animation | Characters, scenes, motion |
-| Game / Roblox | Game-world production |
-| Motion / Documentary / Technical | Graphics and explainers |
-| Editing / Voice / Sound | Assembly, captions, audio |
-| Asset Rights & Credits | License tracking |
-| Quality Assurance | Creative and technical review |
+| Android Native | Direct mobile execution |
+| Mobile Web | Browser-based tools |
+| Cloud | Remote processing |
+| Remote Desktop | Computer access through mobile |
+| Desktop Required | Tasks requiring a computer |
+| Hybrid | Multiple environments combined |
 
----
+### Mobile-friendly activities
 
-## 📱 05 — ANDROID-FIRST WORKFLOW
-
-Your phone can become your creative control room.
-
-| Mode | Meaning |
-|---|---|
-| `ANDROID-NATIVE` | Runs directly in an Android app |
-| `MOBILE-WEB` | Runs in a mobile browser |
-| `CLOUD` | Processing runs remotely |
-| `REMOTE-DESKTOP` | Phone connects to a computer |
-| `DESKTOP-REQUIRED` | Computer realistically required |
-| `HYBRID` | Combines phone, cloud, and desktop |
-
-**Phone-friendly tasks:**
-- Planning and research
+- Research and planning
 - Scriptwriting
 - Prompt engineering
-- Asset reviewing
+- Asset management
 - Voiceover and captions
-- Many editing workflows
+- Video reviewing
+- Supported mobile editing
 
-**Heavy production tasks:**
-- Advanced 3D rendering
-- Complex compositing
-- Large-scale simulations
-- Full Roblox Studio authoring
+Advanced rendering and complex 3D production may require cloud or desktop resources.
 
-These may require cloud or desktop resources.
-
-→ [Read Mobile & Android Production Guide](references/mobile-android.md)
+→ [Mobile & Android Guide](references/mobile-android.md)
 
 ---
 
-## 🛡️ 06 — COPYRIGHT & LICENSING SAFETY
+# 🛡️ COPYRIGHT & COMMERCIAL RIGHTS
 
-AI-generated or free-to-download content is not automatically commercially usable.
+The production workflow considers asset permissions before publication.
 
-The workflow tracks permissions for:
+It covers:
 
 - Images and illustrations
-- Stock footage
 - Music and sound recordings
+- Stock footage
 - Sound effects
 - Fonts and icons
 - 3D models and textures
-- Game assets and screenshots
-- Synthetic voices and AI-generated media
+- Synthetic voices
+- AI-generated media
+- Game-related assets
 
-Example asset statuses:
+Unknown permissions should be flagged for review.
 
-- `VERIFIED_FOR_INTENDED_USE`
-- `ATTRIBUTION_REQUIRED`
-- `UNKNOWN_BLOCKED`
+**Important:** Copyright permission does not guarantee YouTube monetization eligibility.
 
-Copyright permission and platform monetization eligibility are separate matters.
-
-No workflow can guarantee monetization approval or prevent every copyright claim.
-
-→ [Read Rights & Licensing Guide](references/rights-and-licensing.md)
+→ [Rights & Licensing Guide](references/rights-and-licensing.md)
 
 ---
 
-## ⚡ 07 — QUICK START
+# 🚀 QUICK START
 
-### Step 1 — Install
+## 01 — INSTALL
 
-Copy this folder into the skills directory supported by your AI agent.
+Read the installation instructions for your AI agent.
 
-→ [INSTALL.md](INSTALL.md)
+[OPEN INSTALLATION GUIDE →](INSTALL.md)
 
-### Step 2 — Give it a production brief
+## 02 — CREATE A PRODUCTION BRIEF
+
+Example:
 
 ```text
-Create a 40-second vertical animated short.
+Use Universal Video Production.
 
-Topic: An original blocky game-world adventure.
-Style: Colorful 3D, cinematic camera, expressive characters.
+Create a 45-second cinematic animated short.
+
+Topic: An original futuristic adventure.
+Format: Vertical 9:16.
+Style: High-quality 3D animation.
 Language: English.
 Device: Android-first.
-Publishing: Intended for a monetized video channel.
 
-Use original characters and properly licensed assets.
-
-Create:
-- Concept
+Requirements:
 - Original script
 - Storyboard
-- Shot list
-- Production plan
+- Shot-by-shot breakdown
+- Character design
+- Scene creation
+- Voiceover
+- Sound design
 - Captions
-- Asset manifest
-- Quality report
+- Final editing
 
-Identify which tasks can run on Android
-and which require cloud or desktop resources.
+Use original or properly licensed assets.
+
+Identify mobile, cloud and desktop requirements.
+
+Provide an asset manifest and quality report.
 ```
 
-### Step 3 — Approve the creative direction
+## 03 — REVIEW
 
-Review the script, storyboard, or sample before full production when necessary.
+Approve the script, storyboard, visual direction, and sample scenes where appropriate.
 
-### Step 4 — Review deliverables
+## 04 — DELIVER
 
-A complete project may include:
+Depending on the available tools, final deliverables may include:
 
-- Final MP4
+- MP4 video
 - Editable project files
 - Script and storyboard
-- Shot list
-- SRT/VTT captions
+- Captions
 - Thumbnail
 - Asset manifest
-- License evidence
 - Credits
 - Quality report
 
 ---
 
-## 🧰 08 — PROJECT TOOLKIT
-
-Python 3.9+ is recommended for optional helper scripts.
-
-```bash
-# Create a new project
-python scripts/init_project.py MyVideo
-
-# Audit asset manifest
-python scripts/audit_assets.py MyVideo/rights/asset-manifest.csv
-
-# Check project structure
-python scripts/check_project.py MyVideo
-```
-
-These scripts check project structure and manifest completeness. They do not determine legal license validity.
-
----
-
-## 🗂️ 09 — REPOSITORY STRUCTURE
+# 🗂️ REPOSITORY STRUCTURE
 
 <details>
-<summary><strong>📁 Explore the complete project structure</strong></summary>
+<summary><strong>📁 EXPLORE THE PROJECT STRUCTURE</strong></summary>
 
 ```text
 Universal-Video-Production-Super-Skill/
 │
-├── SKILL.md
 ├── README.md
+├── SKILL.md
 ├── INSTALL.md
 ├── SOURCE_INTEGRATION.md
 ├── CHANGELOG.md
 │
 ├── agents/
-│   ├── master-director.md
-│   ├── research-fact-check.md
-│   ├── script-narration.md
-│   ├── storyboard-shot-design.md
-│   ├── animation-2d-3d.md
-│   ├── game-roblox.md
-│   ├── motion-documentary-tech.md
-│   ├── editing-audio.md
-│   ├── asset-rights.md
-│   └── quality-assurance.md
-│
 ├── workflows/
-│   ├── 2d-animation.md
-│   ├── 3d-animation.md
-│   ├── roblox-game-video.md
-│   ├── motion-graphics.md
-│   ├── documentary.md
-│   ├── technical-documentation.md
-│   ├── cinematic.md
-│   └── social-editing.md
-│
 ├── references/
-│   ├── mobile-android.md
-│   ├── rights-and-licensing.md
-│   ├── story-research-and-timing.md
-│   ├── visual-quality-and-continuity.md
-│   └── tool-selection.md
-│
 ├── templates/
 ├── examples/
 ├── scripts/
 │
 └── assets/
-    ├── universal-video-production-super-skill-poster.png
-    ├── hero-banner.svg
-    └── production-flow.svg
+    └── universal-video-production-super-skill-poster.png
 ```
 
 </details>
 
 ---
 
-## 🧩 10 — CROSS-PLATFORM COMPATIBILITY
+# 🧩 CROSS-PLATFORM COMPATIBILITY
 
-The skill uses portable Markdown and project conventions.
+Designed around portable Markdown-based skill instructions.
 
-Supported agent environments include:
+<div align="center">
 
-- Claude
-- OpenAI Codex
-- Cursor
-- Other compatible AI agents
+<img src="https://img.shields.io/badge/CLAUDE-ADAPTABLE-CC785C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CODEX-ADAPTABLE-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CURSOR-ADAPTABLE-38BDF8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OTHER_AGENTS-ADAPTABLE-8B5CF6?style=for-the-badge"/>
 
-Different platforms may use different skill-loading formats, installation paths, and tool systems.
+</div>
 
-**Important:** This package coordinates available tools. It is not itself a universal video renderer. Actual generation, editing, audio production, and rendering depend on connected services and software.
+Actual compatibility depends on each platform's skill-loading conventions, available tools, and execution capabilities.
 
----
-
-## 📚 11 — SOURCE INTEGRATION
-
-The original uploaded skill archives were reviewed for useful workflows and capability patterns.
-
-The unified architecture documents what was integrated and identifies licensing boundaries.
-
-→ [Explore SOURCE_INTEGRATION.md](SOURCE_INTEGRATION.md)
+This project is a workflow and orchestration skill, not a standalone video-rendering application.
 
 ---
 
-## 🧭 12 — PRODUCTION PRINCIPLES
+# 📌 PROJECT PRINCIPLES
 
 | Principle | Standard |
 |---|---|
-| Originality First | Create fresh scripts and visual systems |
-| Research Before Claims | Use traceable factual sources |
-| Mobile Awareness | Identify desktop and cloud requirements |
-| Rights Before Export | Flag unknown permissions |
-| Preview Before Scale | Test representative scenes |
-| Honest Completion | Report only verified outputs |
-| Human Approval | Keep important creative decisions reviewable |
+| Originality | Original creative direction |
+| Accuracy | Research-backed factual claims |
+| Flexibility | Multiple production workflows |
+| Mobile Awareness | Honest device requirements |
+| Licensing | Asset permission tracking |
+| Quality | Structured review |
+| Transparency | No false completion claims |
 
 ---
 
 <div align="center">
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090909,50:7f1d1d,100:ef1b2d&height=3&section=footer" width="100%"/>
 
-# CREATED BY
+<br/>
 
-# RUSTAM SAIKIA
+# ✦ THE CREATOR ✦
 
-**Building a universal creative production system for the next generation of video workflows.**
+<img src="https://readme-typing-svg.demolab.com?font=Brush+Script+MT&weight=700&size=48&duration=3000&pause=1000&color=FF3030&center=true&vCenter=true&width=700&height=85&lines=Rustam+Saikia;Imagine.+Create.+Innovate.;Building+Without+Limits." alt="Animated creator signature"/>
 
-<br>
+## RUSTAM SAIKIA
 
-![Imagine](https://img.shields.io/badge/IMAGINE-111827?style=for-the-badge)
-![Create](https://img.shields.io/badge/CREATE-E11D48?style=for-the-badge)
-![Produce](https://img.shields.io/badge/PRODUCE-2563EB?style=for-the-badge)
-![Verify](https://img.shields.io/badge/VERIFY-16A34A?style=for-the-badge)
+**CREATOR & ARCHITECT OF UNIVERSAL VIDEO PRODUCTION**
 
-<br>
+*Turning creative ideas into structured production workflows.*
 
-**UNIVERSAL VIDEO PRODUCTION · V1.1.0**
+<br/>
 
-*Imagine it. Direct it. Produce it. Verify it.*
+<img src="https://img.shields.io/badge/IMAGINE-111111?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CREATE-B91C1C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PRODUCE-1D4ED8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/INNOVATE-15803D?style=for-the-badge"/>
 
-[MASTER SKILL](SKILL.md) · [INSTALL](INSTALL.md) · [LICENSING](references/rights-and-licensing.md) · [CHANGELOG](CHANGELOG.md)
+<br/><br/>
+
+**UNIVERSAL VIDEO PRODUCTION**
+
+*One Skill · Multiple Creative Worlds · One Unified Workflow*
+
+<br/>
+
+[MASTER SKILL](SKILL.md) · [INSTALLATION](INSTALL.md) · [DOCUMENTATION](SOURCE_INTEGRATION.md)
+
+<br/>
+
+<sub>Designed and developed by Rustam Saikia.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ef1b2d,50:7f1d1d,100:090909&height=120&section=footer" width="100%"/>
 
 </div>
