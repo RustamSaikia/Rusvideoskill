@@ -1,9 +1,8 @@
 
 <div align="center">
 
-<!-- MAIN PROJECT POSTER -->
-<img src="./assets/universal-video-production-super-skill-poster.webp"
-     width="90%"
+
+
      alt="Universal Video Production Super-Skill"/>
 
 <br/><br/>
