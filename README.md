@@ -3,7 +3,7 @@
 
 
 
-     alt="Universal Video Production Super-Skill"/>
+     
 
 <br/><br/>
 
@@ -30,7 +30,7 @@
 
 **CREATED & DESIGNED BY**
 
-# ✦ RUSTAM SAIKIA ✦
+#  RUSTAM SAIKIA 🫶🏻
 
 *AI Workflow Developer · Independent Creator*
 
@@ -384,7 +384,7 @@ This project is a workflow and orchestration skill, not a standalone video-rende
 
 <br/>
 
-# ✦ THE CREATOR ✦
+#  THE CREATOR 💻 
 
 <img src="https://readme-typing-svg.demolab.com?font=Brush+Script+MT&weight=700&size=48&duration=3000&pause=1000&color=FF3030&center=true&vCenter=true&width=700&height=85&lines=Rustam+Saikia;Imagine.+Create.+Innovate.;Building+Without+Limits." alt="Animated creator signature"/>
 
